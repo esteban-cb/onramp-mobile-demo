@@ -30,8 +30,14 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
+# local env files - NEVER commit real credentials
+.env
+.env.local
 .env*.local
+.env.development
+.env.production
+server/.env
+server/.env.local
 
 # typescript
 *.tsbuildinfo
